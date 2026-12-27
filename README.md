@@ -1,5 +1,7 @@
 # Color Runner Clean
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Color-Runner-Clean/)**
+
 A hyper-casual 3D runner built in Unity. Steer your character down the track, pick up matching-color bots to grow your tail, pass through gates, and survive towers and spikes to reach the end fight.
 
 ## Gameplay / Features
